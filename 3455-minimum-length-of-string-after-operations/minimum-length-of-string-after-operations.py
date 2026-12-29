@@ -8,9 +8,6 @@ class Solution:
                 freq[i] += 1
         min_len = 0
         for j in freq.values():
-            if j <= 2:
-                min_len += j
-            else:
                 if j % 2 == 0:
                     min_len += 2
                 else:
